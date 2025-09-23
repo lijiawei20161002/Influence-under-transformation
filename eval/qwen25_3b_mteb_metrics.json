@@ -1,0 +1,23 @@
+{
+  "split": "test",
+  "n": 1986,
+  "overall_accuracy": 0.5589123867069486,
+  "per_label_accuracy": {
+    "anger": 0.35036496350364965,
+    "fear": 0.19642857142857142,
+    "joy": 0.7165697674418605,
+    "love": 0.14743589743589744,
+    "sadness": 0.7633851468048359,
+    "surprise": 0.18461538461538463
+  },
+  "support": {
+    "anger": 274,
+    "fear": 224,
+    "joy": 688,
+    "love": 156,
+    "sadness": 579,
+    "surprise": 65
+  },
+  "model": "Qwen2.5-3B-Instruct",
+  "fewshot": 0
+}
